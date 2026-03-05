@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WeezBobTheWebsite.com</title>
+<style>
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:linear-gradient(45deg,#00c3ff,#ff4d9d,#ffe600,#00ff9d);
+  background-size:400% 400%;
+  animation:bg 12s infinite alternate;
+}
+
+@keyframes bg{
+  0%{background-position:0% 50%}
+  100%{background-position:100% 50%}
+}
+
+header{
+  text-align:center;
+  padding:40px;
+  color:white;
+  background:rgba(0,0,0,0.6);
+}
+
+header h1{
+  font-size:3em;
+}
+
+nav{
+  text-align:center;
+  background:#111;
+  padding:15px;
+}
+
+nav a{
+  color:#fff;
+  margin:0 15px;
+  text-decoration:none;
+  font-weight:bold;
+  font-size:18px;
+}
+
+nav a:hover{
+  color:#ffe600;
+}
+
+.container{
+  max-width:1000px;
+  margin:auto;
+  padding:30px;
+}
+
+.card{
+  background:white;
+  border-radius:15px;
+  padding:25px;
+  margin:25px 0;
+  box-shadow:0 10px 25px rgba(0,0,0,0.2);
+  text-align:center;
+}
+
+button{
+  background:#ff4d9d;
+  border:none;
+  padding:15px 25px;
+  border-radius:10px;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#ff1f7a;
+}
+
+.merch-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+}
+
+.merch-item{
+  background:white;
+  padding:15px;
+  border-radius:12px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+footer{
+  background:#111;
+  color:white;
+  text-align:center;
+  padding:20px;
+  margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🎸 WeezBobTheWebsite.com 🎸</h1>
+<p>The Official WeezBob Fan Store</p>
+</header>
+
+<nav>
+<a href="#tickets">Tour Tickets</a>
+<a href="#merch">Merch</a>
+<a href="#music">Music</a>
+</nav>
+
+<div class="container">
+
+<div class="card" id="tickets">
+<h2>🎟️ WeezBob World Tour</h2>
+<p>Catch WeezBob live!</p>
+
+<ul style="list-style:none;padding:0;font-size:18px;">
+<li>📍 Detroit, MI — June 12, 2026</li>
+<li>📍 Chicago, IL — June 15, 2026</li>
+<li>📍 New York, NY — June 20, 2026</li>
+<li>📍 Los Angeles, CA — June 27, 2026</li>
+<li>📍 Seattle, WA — July 2, 2026</li>
+</ul>
+
+<button>Buy Tickets</button>
+</div>
+
+<div class="card" id="merch">
+<h2>🛒 Merch Store</h2>
+<div class="merch-grid">
+
+<div class="merch-item">
+<h3>WeezBob T‑Shirt</h3>
+<p>$25</p>
+<button>Buy</button>
+</div>
+
+<div class="merch-item">
+<h3>Blue Album Hoodie</h3>
+<p>$45</p>
+<button>Buy</button>
+</div>
+
+<div class="merch-item">
+<h3>WeezBob Hat</h3>
+<p>$20</p>
+<button>Buy</button>
+</div>
+
+<div class="merch-item">
+<h3>Signed Poster</h3>
+<p>$30</p>
+<button>Buy</button>
+</div>
+
+</div>
+</div>
+
+<div class="card" id="music">
+<h2>🎵 Albums</h2>
+<p>Listen to classic WeezBob albums!</p>
+
+<div class="merch-grid">
+
+<div class="merch-item">
+<h3>The Blue Sponge Album</h3>
+<p>A spongey twist on the classic blue sound.</p>
+<button onclick="playSong()">Play a Song</button>
+</div>
+
+<div class="merch-item">
+<h3>Jellyzer</h3>
+<p>The legendary jellyfish + rock crossover album.</p>
+<button onclick="playSong()">Play a Song</button>
+</div>
+
+<div class="merch-item">
+<h3>Slezzer</h3>
+<p>The chaotic experimental WeezBob era.</p>
+<button onclick="playSong()">Play a Song</button>
+</div>
+
+<div class="merch-item">
+<h3>WeezBob Greatest Waves</h3>
+<p>Fan-favorite hits from Bikini Bottom to the garage.</p>
+<button onclick="playSong()">Play a Song</button>
+</div>
+
+</div>
+
+<div id="player" style="margin-top:25px;"></div>
+
+<script>
+function playSong(){
+ document.getElementById("player").innerHTML = '<iframe width="560" height="315" src="https://www.youtube.com/embed/tkzY_VwNIek" title="Ocean Man" frameborder="0" allowfullscreen></iframe>';
+}
+</script>
+
+</div>
+
+<div class="merch-item">
+<h3>Jellyzer</h3>
+<p>The legendary jellyfish + rock crossover album.</p>
+<button>Listen</button>
+</div>
+
+<div class="merch-item">
+<h3>Slezzer</h3>
+<p>The chaotic experimental WeezBob era.</p>
+<button>Listen</button>
+</div>
+
+<div class="merch-item">
+<h3>WeezBob Greatest Waves</h3>
+<p>Fan‑favorite hits from Bikini Bottom to the garage.</p>
+<button>Listen</button>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 WeezBobTheWebsite.com</p>
+</footer>
+
+</body>
+</html>
